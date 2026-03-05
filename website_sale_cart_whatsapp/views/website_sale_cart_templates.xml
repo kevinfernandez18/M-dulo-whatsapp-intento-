@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <template id="website_sale_cart_inherit_whatsapp_button" inherit_id="website_sale.cart" name="Website Sale Cart WhatsApp Button">
+        <xpath expr="//a[@href='/shop/checkout']" position="after">
+            <a href="#" class="btn btn-outline-success w-100 mt-2 o_whatsapp_cart_btn" role="button">
+                Enviar a WhatsApp
+            </a>
+        </xpath>
+    </template>
+</odoo>
